@@ -13,6 +13,6 @@ while True:
         print("sahi ! App",tries, "jeet gaye !")
         break
     elif guess < number:
-        print("Thoda bada socho")
+        print("Number isse BADA hai,upar jao")
     else:
-        print("Thoda chhota number socho")
+        print("Number isse CHHOTA hai, neeche jao")
