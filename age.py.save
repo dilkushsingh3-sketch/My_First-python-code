@@ -1,5 +1,0 @@
-naam = input("App naam batao!: ")
-age = int(input("Apna Age batao: ")
-
-if age < 18:
-    print("app chote ho	
